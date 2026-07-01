@@ -1,0 +1,332 @@
+[
+  {
+    "chunk_id": "df40b468-09b1-4c18-a945-239d03efc72f_0",
+    "document_id": "df40b468-09b1-4c18-a945-239d03efc72f",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 0,
+    "faiss_index": 0,
+    "text": "Siri Chandana V Full Stack Developer      \n      \n +91 9133424026       sirichandana.vuppu@gmail.com         LinkedIn Profile        Hyderabad      \n      \nProfile  \n---------------------------------------------------------------------------------------------------------------------------------------      \n      \nDynamic Full Stack Developer with over 2 years of experience in designing, developing, and maintaining \nrobust web applications. Proven ability to improve application performance and us",
+    "char_start": 0,
+    "char_end": 500
+  },
+  {
+    "chunk_id": "df40b468-09b1-4c18-a945-239d03efc72f_1",
+    "document_id": "df40b468-09b1-4c18-a945-239d03efc72f",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 1,
+    "faiss_index": 1,
+    "text": "ability to improve application performance and user engagement through \nefficient front-end and back-end solutions. Proficient in ASP.NET Core, C#, Angular, and a solid foundation in \nimplementing CI / CD Pipelines and GenAI tools, ensuring high-quality software delivery and optimizing \nprocesses. Strong problem-solving abilities and effective communication skills facilitate collaboration in fast \npaced environments, driving project success and innovation.      \n  \nSkills  \n--------------------",
+    "char_start": 450,
+    "char_end": 950
+  },
+  {
+    "chunk_id": "df40b468-09b1-4c18-a945-239d03efc72f_2",
+    "document_id": "df40b468-09b1-4c18-a945-239d03efc72f",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 2,
+    "faiss_index": 2,
+    "text": "innovation.      \n  \nSkills  \n----------------------------------------------------------------------------------------------------------------------------------------      \n• Front-end: HTML, CSS, Bootstrap, JavaScript, TypeScript, Angular     \n• Back-end: ASP.NET Core, C#, RESTful API, Skillful -Node JS, Python      \n• Databases: MySQL     \n• Cloud: Skillful -Azure / AWS, CI/CD Pipeline    \n• GenAI: Skillful -Ollama, Dall-E, OpenAI and GitHub Copilot \n• Others: Bit Bucket, GitHub and JIRA",
+    "char_start": 900,
+    "char_end": 1400
+  },
+  {
+    "chunk_id": "df40b468-09b1-4c18-a945-239d03efc72f_3",
+    "document_id": "df40b468-09b1-4c18-a945-239d03efc72f",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 3,
+    "faiss_index": 3,
+    "text": "pilot \n• Others: Bit Bucket, GitHub and JIRA    \n \nWork Experience  \n--------------------------------------------------------------------------------------------------------------------------------------       \n Expeed Software Pvt Ltd. Hyderabad   - Associate Software Engineer -   Oct 2023-Present \n                          \nSchneider Electric – Resource Advisor \n     \n• Developed and maintained web applications using ASP. Net C#, Angular and SQL resulting 15% \nincrease in user engagement.",
+    "char_start": 1350,
+    "char_end": 1850
+  },
+  {
+    "chunk_id": "df40b468-09b1-4c18-a945-239d03efc72f_4",
+    "document_id": "df40b468-09b1-4c18-a945-239d03efc72f",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 4,
+    "faiss_index": 4,
+    "text": "L resulting 15% \nincrease in user engagement.     \n• Worked on maintenance, production support and small enhancement tickets, improving existing \nfeatures and fixing production issues to ensure application stability and reliability.     \n• Implemented and tested RESTful APIs, contributing to smoother data communication between \nfront-end and back-end systems.    \n• Conducted comprehensive unit testing and reduced bug reports.      \n• Leveraged GitHub Copilot to increase code completion time by 2",
+    "char_start": 1800,
+    "char_end": 2300
+  },
+  {
+    "chunk_id": "df40b468-09b1-4c18-a945-239d03efc72f_5",
+    "document_id": "df40b468-09b1-4c18-a945-239d03efc72f",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 5,
+    "faiss_index": 5,
+    "text": "tHub Copilot to increase code completion time by 25% and reduce reflecting \nboilerplate code.     \n• Participated in requirement analysis and contributed ideas for UI improvements.\n\nRA Report Modernization (Site Details Project) -Present \n    \n• Redesigning and enhancing legacy ASP.NET modules using Angular, C#, and SQL Server to \nalign with modern UI standards.    \n• Implemented component-based architecture in Angular for modularity and reusability.    \n• Created and integrated RESTful APIs to",
+    "char_start": 2250,
+    "char_end": 2750
+  },
+  {
+    "chunk_id": "df40b468-09b1-4c18-a945-239d03efc72f_6",
+    "document_id": "df40b468-09b1-4c18-a945-239d03efc72f",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 6,
+    "faiss_index": 6,
+    "text": "ity.    \n• Created and integrated RESTful APIs to enable smooth communication between front-end and \nback-end services.    \n• Implemented data translations in SQL to support multi-language and localized content display \nwithin reports.    \n• Actively contributing to improve usability, scalability, and performance.    \n    \nPOC’s   \n-----------------------------------------------------------------------------------------------------------------------------     \n    \n1. AI Chatbot Development",
+    "char_start": 2700,
+    "char_end": 3200
+  },
+  {
+    "chunk_id": "df40b468-09b1-4c18-a945-239d03efc72f_7",
+    "document_id": "df40b468-09b1-4c18-a945-239d03efc72f",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 7,
+    "faiss_index": 7,
+    "text": "---------     \n    \n1. AI Chatbot Development    \n \n• Developed a micro-application using Angular and integrated a chatbot leveraging the Ollama \ntool for intelligent conversational interactions.    \n• Built an AI-powered Image Generation Chatbot using OpenAI API (DALL·E) for generating \nimages based on user prompts.    \n    \n2. ASP.Net Application deployment in Azure DevOps      \n \n• Developed a full-stack application using ASP.NET and deployed it to Azure App Service.     \n• Created and config",
+    "char_start": 3150,
+    "char_end": 3650
+  },
+  {
+    "chunk_id": "df40b468-09b1-4c18-a945-239d03efc72f_8",
+    "document_id": "df40b468-09b1-4c18-a945-239d03efc72f",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 8,
+    "faiss_index": 8,
+    "text": "it to Azure App Service.     \n• Created and configured Azure DevOps pipelines (YAML) to automate build and release \nprocesses.     \n• Integrated CI/CD pipeline with Azure Repos and Artifacts, enabling smooth deployment.    \n• Reduced manual intervention by 40% and deployment time by 60% through automation.    \nEducation  \n----------------------------------------------------------------------------------------------------------------------------------------    \n• B. Tech (Computer Science Enginee",
+    "char_start": 3600,
+    "char_end": 4100
+  },
+  {
+    "chunk_id": "df40b468-09b1-4c18-a945-239d03efc72f_9",
+    "document_id": "df40b468-09b1-4c18-a945-239d03efc72f",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 9,
+    "faiss_index": 9,
+    "text": "----------    \n• B. Tech (Computer Science Engineering), Malla Reddy Institute of Technology, JNTU \nHyderabad, Jul 2023      \n• Intermediate, Sr Chaitanya Jr. College, Hyderabad, Mar 2019      \n• 10th CBSE, DAV Public School Hyderabad, Mar 2017      \n    \nAwards & Certificates  \n----------------------------------------------------------------------------------------------------------------------------------------     \n     \n• Certificate in Simplilearn’s Microsoft Azure Fundamentals.    \n• Certi",
+    "char_start": 4050,
+    "char_end": 4550
+  },
+  {
+    "chunk_id": "df40b468-09b1-4c18-a945-239d03efc72f_10",
+    "document_id": "df40b468-09b1-4c18-a945-239d03efc72f",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 10,
+    "faiss_index": 10,
+    "text": "ilearn’s Microsoft Azure Fundamentals.    \n• Certificate in Simplilearn’s what is ChatGPT?    \n• Participated and won Kabaddi in inter-school competitions.",
+    "char_start": 4500,
+    "char_end": 4655
+  },
+  {
+    "chunk_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981_0",
+    "document_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981",
+    "source_file": "Siri_Chandana_V_Resume_.pdf",
+    "chunk_index": 0,
+    "faiss_index": 11,
+    "text": "Siri Chandana V Full Stack Developer       \n       \n+91 9133424026       sirichandana.vuppu@gmail.com         LinkedIn Profile        Hyderabad \nPROFILE   \n------------------------------------------------------------------------------------------------------------------------------     \n       \nDynamic Full Stack Developer with over 2 years of experience in designing, developing, and maintaining \nrobust web applications. Proven ability to improve application performance and user engagement throu",
+    "char_start": 0,
+    "char_end": 500
+  },
+  {
+    "chunk_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981_1",
+    "document_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981",
+    "source_file": "Siri_Chandana_V_Resume_.pdf",
+    "chunk_index": 1,
+    "faiss_index": 12,
+    "text": "application performance and user engagement through \nefficient front -end and back -end solutions. Proficient in ASP.NET Core, C#, Angular , and a solid \nfoundation in implementing CI / CD Pipelines and GenAI tools, ensuring high-quality software delivery \nand optimizing processes. Strong problem -solving abilities and effective communication skills facilitate \ncollaboration in fast paced environments, driving project success and innovation.       \nSKILLS   \n------------------------------------",
+    "char_start": 450,
+    "char_end": 950
+  },
+  {
+    "chunk_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981_2",
+    "document_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981",
+    "source_file": "Siri_Chandana_V_Resume_.pdf",
+    "chunk_index": 2,
+    "faiss_index": 13,
+    "text": "SKILLS   \n-------------------------------------------------------------------------------------------------------------------------------       \n• Front-end: HTML, CSS, Bootstrap, JavaScript, TypeScript, Angular      \n• Back-end: ASP.NET Core, C#, RESTful API  \n• Databases: MySQL      \n• Cloud: Skillful -Azure / AWS, CI/CD Pipeline     \n• GenAI: Skillful -Ollama, Dall-E, OpenAI and GitHub Copilot  \n• Others: Bit Bucket, GitHub and JIRA     \nWORK EXPERIENCE   \n--------------------------------",
+    "char_start": 900,
+    "char_end": 1400
+  },
+  {
+    "chunk_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981_3",
+    "document_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981",
+    "source_file": "Siri_Chandana_V_Resume_.pdf",
+    "chunk_index": 3,
+    "faiss_index": 14,
+    "text": "ORK EXPERIENCE   \n------------------------------------------------------------------------------------------------------------------------------     \n Expeed Software Pvt Ltd. Hyderabad   - Associate Software Engineer | Oct 2023 – Present \nTechnologies & Tools Used: HTML, CSS, Bootstrap, JavaScript, Angular, ASP.NET Core, C#, \nRESTful API, MySQL, JIRA, GitHub, GitHub Copilot \nSchneider Electric – Resource Advisor  \n      \n• Developed and maintained web applications using ASP. Net C#, Angular and",
+    "char_start": 1350,
+    "char_end": 1850
+  },
+  {
+    "chunk_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981_4",
+    "document_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981",
+    "source_file": "Siri_Chandana_V_Resume_.pdf",
+    "chunk_index": 4,
+    "faiss_index": 15,
+    "text": "ed web applications using ASP. Net C#, Angular and SQL \nresulting 15% increase in user engagement.      \n• Worked on maintenance, production support and small enhancement tickets, improving \nexisting features and fixing production issues to ensure application stability and reliability.      \n• Implemented and tested RESTful APIs , contributing to smoother data communication \nbetween front-end and back-end systems.     \n• Conducted comprehensive unit testing and reduced bug reports.       \n• Leve",
+    "char_start": 1800,
+    "char_end": 2300
+  },
+  {
+    "chunk_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981_5",
+    "document_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981",
+    "source_file": "Siri_Chandana_V_Resume_.pdf",
+    "chunk_index": 5,
+    "faiss_index": 16,
+    "text": "nit testing and reduced bug reports.       \n• Leveraged GitHub Copilot to increase code completion time by 25% and reduce reflecting \nboilerplate code.      \n• Participated in requirement analysis and contributed ideas for UI improvements.\n\nRA Report Modernization (Site Details Project) -Present  \n     \n• Redesigning and enhancing legacy ASP.NET modules using Angular, C#, and SQL Server \nto align with modern UI standards.     \n• Implemented component-based architecture in Angular for modularity",
+    "char_start": 2250,
+    "char_end": 2750
+  },
+  {
+    "chunk_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981_6",
+    "document_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981",
+    "source_file": "Siri_Chandana_V_Resume_.pdf",
+    "chunk_index": 6,
+    "faiss_index": 17,
+    "text": "nent-based architecture in Angular for modularity and reusability.     \n• Created and integrated RESTful APIs to enable smooth communication between front-end \nand back-end services.     \n• Implemented data translations in SQL to support multi -language and localized content \ndisplay within reports.     \n• Actively contributing to improve usability, scalability, and performance.     \n     \nPROOF OF CONCEPTS (POCS) \n---------------------------------------------------------------------------------",
+    "char_start": 2700,
+    "char_end": 3200
+  },
+  {
+    "chunk_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981_7",
+    "document_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981",
+    "source_file": "Siri_Chandana_V_Resume_.pdf",
+    "chunk_index": 7,
+    "faiss_index": 18,
+    "text": "--------------------------------------------------------------------------------------      \n1. AI Chatbot Development     \n  \n• Developed a micro-application using Angular and integrated a chatbot leveraging the \nOllama tool for intelligent conversational interactions.     \n• Built an AI-powered Image Generation Chatbot  using OpenAI API (DALL·E)  for \ngenerating images based on user prompts.     \n2. ASP.Net Application deployment in Azure DevOps       \n  \n• Developed a full-stack application u",
+    "char_start": 3150,
+    "char_end": 3650
+  },
+  {
+    "chunk_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981_8",
+    "document_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981",
+    "source_file": "Siri_Chandana_V_Resume_.pdf",
+    "chunk_index": 8,
+    "faiss_index": 19,
+    "text": "s       \n  \n• Developed a full-stack application using ASP.NET and deployed it to Azure App Service.      \n• Created and configured Azure DevOps pipelines (YAML) to automate build and release \nprocesses.      \n• Integrated CI/CD pipeline with Azure Repos and Artifacts, enabling smooth deployment.     \n• Reduced manual intervention by 40% and deployment time by 60% through automation.  \nEDUCATION \n----------------------------------------------------------------------------------------------------",
+    "char_start": 3600,
+    "char_end": 4100
+  },
+  {
+    "chunk_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981_9",
+    "document_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981",
+    "source_file": "Siri_Chandana_V_Resume_.pdf",
+    "chunk_index": 9,
+    "faiss_index": 20,
+    "text": "-------------------------------------------------------------------      \n• B. Tech (Computer Science Engineering) , Malla Reddy Institute of Technology, JNTU \nHyderabad, Jul 2023       \n• Intermediate, Sr Chaitanya Jr. College, Hyderabad, Mar 2019       \n• 10th CBSE, DAV Public School Hyderabad, Mar 2017       \n     \nAWARDS & CERTIFICATES   \n-------------------------------------------------------------------------------------------------------------------------------      \n      \n• Certificate",
+    "char_start": 4050,
+    "char_end": 4550
+  },
+  {
+    "chunk_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981_10",
+    "document_id": "4a1a9f47-19c4-4b83-943b-7f1682d2e981",
+    "source_file": "Siri_Chandana_V_Resume_.pdf",
+    "chunk_index": 10,
+    "faiss_index": 21,
+    "text": "----------------------      \n      \n• Certificate in Simplilearn’s Microsoft Azure Fundamentals.     \n• Certificate in Simplilearn’s what is ChatGPT?     \n• Winner, Kabaddi – Inter-School Competition.",
+    "char_start": 4500,
+    "char_end": 4700
+  },
+  {
+    "chunk_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d_0",
+    "document_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 0,
+    "faiss_index": 22,
+    "text": "Siri Chandana V Full Stack Developer      \n      \n +91 9133424026       sirichandana.vuppu@gmail.com         LinkedIn Profile        Hyderabad      \n      \nProfile  \n---------------------------------------------------------------------------------------------------------------------------------------      \n      \nDynamic Full Stack Developer with over 2 years of experience in designing, developing, and maintaining \nrobust web applications. Proven ability to improve application performance and us",
+    "char_start": 0,
+    "char_end": 500
+  },
+  {
+    "chunk_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d_1",
+    "document_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 1,
+    "faiss_index": 23,
+    "text": "ability to improve application performance and user engagement through \nefficient front-end and back-end solutions. Proficient in ASP.NET Core, C#, Angular, and a solid foundation in \nimplementing CI / CD Pipelines and GenAI tools, ensuring high-quality software delivery and optimizing \nprocesses. Strong problem-solving abilities and effective communication skills facilitate collaboration in fast \npaced environments, driving project success and innovation.      \n  \nSkills  \n--------------------",
+    "char_start": 450,
+    "char_end": 950
+  },
+  {
+    "chunk_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d_2",
+    "document_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 2,
+    "faiss_index": 24,
+    "text": "innovation.      \n  \nSkills  \n----------------------------------------------------------------------------------------------------------------------------------------      \n• Front-end: HTML, CSS, Bootstrap, JavaScript, TypeScript, Angular     \n• Back-end: ASP.NET Core, C#, RESTful API, Skillful -Node JS, Python      \n• Databases: MySQL     \n• Cloud: Skillful -Azure / AWS, CI/CD Pipeline    \n• GenAI: Skillful -Ollama, Dall-E, OpenAI and GitHub Copilot \n• Others: Bit Bucket, GitHub and JIRA",
+    "char_start": 900,
+    "char_end": 1400
+  },
+  {
+    "chunk_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d_3",
+    "document_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 3,
+    "faiss_index": 25,
+    "text": "pilot \n• Others: Bit Bucket, GitHub and JIRA    \n \nWork Experience  \n--------------------------------------------------------------------------------------------------------------------------------------       \n Expeed Software Pvt Ltd. Hyderabad   - Associate Software Engineer -   Oct 2023-Present \n                          \nSchneider Electric – Resource Advisor \n     \n• Developed and maintained web applications using ASP. Net C#, Angular and SQL resulting 15% \nincrease in user engagement.",
+    "char_start": 1350,
+    "char_end": 1850
+  },
+  {
+    "chunk_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d_4",
+    "document_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 4,
+    "faiss_index": 26,
+    "text": "L resulting 15% \nincrease in user engagement.     \n• Worked on maintenance, production support and small enhancement tickets, improving existing \nfeatures and fixing production issues to ensure application stability and reliability.     \n• Implemented and tested RESTful APIs, contributing to smoother data communication between \nfront-end and back-end systems.    \n• Conducted comprehensive unit testing and reduced bug reports.      \n• Leveraged GitHub Copilot to increase code completion time by 2",
+    "char_start": 1800,
+    "char_end": 2300
+  },
+  {
+    "chunk_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d_5",
+    "document_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 5,
+    "faiss_index": 27,
+    "text": "tHub Copilot to increase code completion time by 25% and reduce reflecting \nboilerplate code.     \n• Participated in requirement analysis and contributed ideas for UI improvements.\n\nRA Report Modernization (Site Details Project) -Present \n    \n• Redesigning and enhancing legacy ASP.NET modules using Angular, C#, and SQL Server to \nalign with modern UI standards.    \n• Implemented component-based architecture in Angular for modularity and reusability.    \n• Created and integrated RESTful APIs to",
+    "char_start": 2250,
+    "char_end": 2750
+  },
+  {
+    "chunk_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d_6",
+    "document_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 6,
+    "faiss_index": 28,
+    "text": "ity.    \n• Created and integrated RESTful APIs to enable smooth communication between front-end and \nback-end services.    \n• Implemented data translations in SQL to support multi-language and localized content display \nwithin reports.    \n• Actively contributing to improve usability, scalability, and performance.    \n    \nPOC’s   \n-----------------------------------------------------------------------------------------------------------------------------     \n    \n1. AI Chatbot Development",
+    "char_start": 2700,
+    "char_end": 3200
+  },
+  {
+    "chunk_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d_7",
+    "document_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 7,
+    "faiss_index": 29,
+    "text": "---------     \n    \n1. AI Chatbot Development    \n \n• Developed a micro-application using Angular and integrated a chatbot leveraging the Ollama \ntool for intelligent conversational interactions.    \n• Built an AI-powered Image Generation Chatbot using OpenAI API (DALL·E) for generating \nimages based on user prompts.    \n    \n2. ASP.Net Application deployment in Azure DevOps      \n \n• Developed a full-stack application using ASP.NET and deployed it to Azure App Service.     \n• Created and config",
+    "char_start": 3150,
+    "char_end": 3650
+  },
+  {
+    "chunk_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d_8",
+    "document_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 8,
+    "faiss_index": 30,
+    "text": "it to Azure App Service.     \n• Created and configured Azure DevOps pipelines (YAML) to automate build and release \nprocesses.     \n• Integrated CI/CD pipeline with Azure Repos and Artifacts, enabling smooth deployment.    \n• Reduced manual intervention by 40% and deployment time by 60% through automation.    \nEducation  \n----------------------------------------------------------------------------------------------------------------------------------------    \n• B. Tech (Computer Science Enginee",
+    "char_start": 3600,
+    "char_end": 4100
+  },
+  {
+    "chunk_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d_9",
+    "document_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 9,
+    "faiss_index": 31,
+    "text": "----------    \n• B. Tech (Computer Science Engineering), Malla Reddy Institute of Technology, JNTU \nHyderabad, Jul 2023      \n• Intermediate, Sr Chaitanya Jr. College, Hyderabad, Mar 2019      \n• 10th CBSE, DAV Public School Hyderabad, Mar 2017      \n    \nAwards & Certificates  \n----------------------------------------------------------------------------------------------------------------------------------------     \n     \n• Certificate in Simplilearn’s Microsoft Azure Fundamentals.    \n• Certi",
+    "char_start": 4050,
+    "char_end": 4550
+  },
+  {
+    "chunk_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d_10",
+    "document_id": "f23ea004-0ad8-4564-aa6d-d1599ffb340d",
+    "source_file": "Siri_Chandana_Resume.pdf",
+    "chunk_index": 10,
+    "faiss_index": 32,
+    "text": "ilearn’s Microsoft Azure Fundamentals.    \n• Certificate in Simplilearn’s what is ChatGPT?    \n• Participated and won Kabaddi in inter-school competitions.",
+    "char_start": 4500,
+    "char_end": 4655
+  }
+]
